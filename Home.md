@@ -52,6 +52,8 @@ I hope someone liked it and have fun using it! ^^~
 
 ~~~~~~~~~~~~~~
 
+~~~~~~~~~~~~~~
+
 Oi gente,
 
 Eu desenvolvi um novo add-on para Blender 4.4 (e versões mais recentes) que permite ajustar múltiplos keyframes diretamente pela viewport. Testei bastante em cenas e computadores diferentes. O nome é Anim Offset Pro, porque ele ajuda a propagar ajustes de pose por vários quadros da animação. ✅
