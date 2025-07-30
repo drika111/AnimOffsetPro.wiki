@@ -3,7 +3,6 @@ Welcome to the AnimOffsetPro wiki!
 
 [Explaining video](https://www.youtube.com/watch?v=FIPdE5LA5aw)
 
-<img width="1920" height="1080" alt="im_Addon_AnimOffsetPro_Vteste1" src="https://github.com/user-attachments/assets/061ff572-64f1-49ce-a818-49cf397d0952" />
 
 <img width="256" height="256" alt="im_Addon_AnimOffsetPro_Icon" src="https://github.com/user-attachments/assets/5630f0c0-eb08-4856-9734-fe2049af478b" />
 
